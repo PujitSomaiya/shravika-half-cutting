@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": ".",
+  "rewrites": [
+    {
+      "source": "/((?!assets/|canvaskit/|icons/|.*\\.(?:js|mjs|css|json|png|jpg|jpeg|gif|svg|ico|webp|woff|woff2|ttf|otf|wasm|map|txt|xml|webmanifest)$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
